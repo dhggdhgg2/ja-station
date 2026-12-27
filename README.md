@@ -12,4 +12,6 @@
 - 음성: VOICEVOX Nemo (이 음성을 기계 학습에 쓸 수 없습니다. 규약: https://voicevox.hiroshiba.jp/nemo/term/)
 - 획순: KanjiVG © Ulrich Apel, CC BY-SA 3.0, https://kanjivg.tagaini.net
 - 억양 확인: Kanjium © Uros O., CC BY-SA 4.0, https://github.com/mifunetoshiro/kanjium
+- 직접 쓴 말의 읽는 법: mecab-ipadic 2.7.0에서 추림. © 2000–2003 Nara Institute of Science and Technology (전문: gh-pages의 yomi-license.txt)
+- 앱 사전에 없는 말의 번역: MyMemory (사용자가 켰을 때만), https://mymemory.translated.net
 - 글꼴: Zen Maru Gothic, IBM Plex Sans KR (SIL Open Font License 1.1)
